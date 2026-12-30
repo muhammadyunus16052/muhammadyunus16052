@@ -6,7 +6,7 @@ I build Android apps and experiment with Windows Subsystem for Android (WSA).
 
 | Project | Description |
 |---|---|
-| [**Pixel Player**](https://github.com/muhammadyunus16052/Video-Player) | Free Android video player with gesture controls, playlists and app lock |
+| [**Video Player**](https://github.com/muhammadyunus16052/Video-Player) | Free Android video player with gesture controls, playlists and app lock |
 | [**WSA Tablet to Desktop**](https://github.com/muhammadyunus16052/WSA-convert-Tablet-to-Desktop-Module-) | Magisk module that switches WSA to desktop mode |
 | [**Googlebook Profile for WSA**](https://github.com/muhammadyunus16052/WSA-Googlebook-Profile-Module) | Experimental module that reports WSA as a Dell XPS Googlebook |
 
